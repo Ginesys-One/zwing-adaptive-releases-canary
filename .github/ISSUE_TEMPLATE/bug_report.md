@@ -9,10 +9,14 @@ assignees: ''
 ## Operating System
 <!-- Please select your operating system -->
 - [ ] Windows
+- [ ] macOS (Apple silicon)
+- [ ] macOS (Intel)
 - [ ] Linux
 
+OS version: 
+
 ## Application Version
-<!-- Please provide the version number of Zwing Adaptive POS you are using -->
+<!-- Please provide the version number of Zwing Adaptive POS Canary you are using -->
 Version: 
 
 ## Bug Description
